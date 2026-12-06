@@ -11,6 +11,26 @@
 <meta property="og:image" content="https://vbti.co.kr/og-image.png">
 <meta property="og:url" content="https://vbti.co.kr/">
 <meta name="twitter:card" content="summary_large_image">
+<style id="book-css">
+.book{display:grid;grid-template-columns:.78fr 1.22fr;gap:44px;align-items:start}
+.book .cv{position:relative}
+.book .cv img{width:100%;display:block;border-radius:10px;border:1px solid var(--line-strong);box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.book .pv{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.book .pv img{width:100%;display:block;border-radius:6px;border:1px solid var(--line)}
+.book .pvc{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--muted);margin-top:8px;text-transform:uppercase}
+.book .lead{font-family:var(--display);font-weight:700;font-size:clamp(19px,2.2vw,24px);line-height:1.5;margin:0 0 16px;color:var(--fg)}
+.book .lead em{font-style:normal;color:var(--gold-hi)}
+.book p.d{margin:0 0 18px;color:var(--fg-2,#cfc7b6);line-height:1.75}
+.book ul.f{list-style:none;margin:0 0 22px;padding:0;border-top:1px solid var(--line)}
+.book ul.f li{display:grid;grid-template-columns:108px 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.book ul.f b{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--gold);padding-top:3px}
+.book .buy{background:var(--surface);border:1px solid var(--line-strong);border-radius:16px;padding:20px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.book .pr small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;color:var(--muted)}
+.book .pr strong{font-family:var(--display);font-size:30px;font-weight:900;color:var(--fg)}
+.book .pr span{display:block;font-size:12.5px;color:var(--gold-hi);margin-top:2px}
+.book .sub{margin-top:12px;font-size:13px;color:var(--muted)}
+@media (max-width:880px){.book{grid-template-columns:1fr;gap:28px}.book .cv{max-width:340px}.book ul.f li{grid-template-columns:88px 1fr}}
+</style>
 </head>
 <body>
 <title>OPENMIC × VBTI</title>
@@ -178,7 +198,7 @@
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="#top"><b>OPEN MIC</b><span>× VBTI</span></a>
-    <nav><a href="#services">하는 일</a><a href="#onetake">원테이크</a><a href="#how">진단 → 레슨</a><a href="#studio">스튜디오</a><a href="#coach">코치</a><a href="#visit">오시는 길</a></nav>
+    <nav><a href="#services">하는 일</a><a href="#onetake">원테이크</a><a href="#how">진단 → 레슨</a><a href="#studio">스튜디오</a><a href="#book">책</a><a href="#coach">코치</a><a href="#visit">오시는 길</a></nav>
     <a class="btn gold sm" href="https://vbti.kr/tuner?s=cokr">무료 튜너 열기</a>
   </div>
 </header>
@@ -265,6 +285,34 @@
       <figure><img src="img/gear.jpg" alt="스튜디오 악기와 모니터 스피커, 기타와 키보드" loading="lazy"><figcaption><b>GEAR</b>마이크 · 모니터 · 기타 · 키보드</figcaption></figure>
       <figure><img src="img/neon.jpg" alt="스튜디오 네온 사인과 녹음 부스" loading="lazy"><figcaption><b>NIGHT</b>22시까지 · 예약하면 혼자 써도 됨</figcaption></figure>
       <figure><img src="img/kiki.jpg" alt="매장 고양이 키키가 유리창 너머를 보는 모습" loading="lazy"><figcaption><b>KIKI</b>상주 고양이 · 상담 온 분과 놀아줌</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap">
+    <div class="sec-h"><div><div class="eyebrow">Book</div><h2>유형별 고음 잘 내는 법</h2></div><p>VBTI 보컬 유형 16가지 · 최종수 지음</p></div>
+    <div class="book">
+      <div class="cv">
+        <img src="img/book-cover.jpg" loading="lazy" alt="책 표지: 유형별 고음 잘 내는 법">
+        <div class="pv"><img src="img/book-pv-07.jpg" loading="lazy" alt="책 미리보기: 소리 나는 순서"><img src="img/book-pv-21.jpg" loading="lazy" alt="책 미리보기: 유형 한 쪽"><img src="img/book-pv-44.jpg" loading="lazy" alt="책 미리보기: 발음"></div>
+        <div class="pvc">미리보기 · 55쪽 중 3쪽</div>
+      </div>
+      <div>
+        <p class="lead">고음은 타고나는 게 아니다.<br><em>내 유형에 맞게 다듬는 것이다.</em></p>
+        <p class="d">같은 고음인데 사람마다 막히는 데가 다릅니다. 무료 테스트로 내 유형 네 글자를 찾고, 책에서 내 유형 한 쪽을 펴고, 보컬튜너 앱을 켜 둔 채 따라 하는 책입니다.</p>
+        <ul class="f">
+          <li><b>16유형</b><span>유형마다 한 쪽 — 이런 분 · 고음에서는 · 이렇게 해 보세요 · 연습곡</span></li>
+          <li><b>솔루션</b><span>'앗' 발음으로 하는 발성 연습과 웜업 세 가지</span></li>
+          <li><b>앱과 함께</b><span>장마다 「튜너에서 해 보기」 — 책의 QR로 보컬튜너 VBTI 설치</span></li>
+          <li><b>형식</b><span>PDF 전자책 · A4 55쪽 · 결제 후 바로 내려받기</span></li>
+        </ul>
+        <div class="buy">
+          <div class="pr"><small>전자책 · PDF</small><strong>15,000원</strong><span>결제 후 바로 내려받기</span></div>
+          <a class="btn gold" href="https://vbti.kr/book?s=cokr">전자책 구매하기 →</a>
+        </div>
+        <div class="sub">종이책은 준비 중이에요.</div>
+      </div>
     </div>
   </div>
 </section>
