@@ -91,6 +91,8 @@
   .phone .foot span { color: var(--fg-2); font-size: 12px; }
   .art { position: relative; width: min(520px, 100%); margin: 0 auto; aspect-ratio: 860 / 800; max-width: 100%; border-radius: 24px; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,.6), 0 0 0 1px rgba(232,194,90,.18), 0 0 80px rgba(212,175,55,.14); background: #000; }
   .art video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.art video.alt { opacity: 0; transition: opacity .9s ease; }
+.art.swap video.alt { opacity: 1; }
   .art::after { content: ""; position: absolute; inset: 0; background: radial-gradient(110% 100% at 50% 50%, transparent 60%, rgba(11,10,8,.5) 100%); pointer-events: none; }
 
   /* ticker */
@@ -216,8 +218,10 @@
       </div>
       <div class="meta"><span>16 유형 · 5축 코어</span><span>매일 10:00–22:00</span><span>0507-1413-5530</span></div>
     </div>
-    <div class="art" aria-label="VBTI 밸런스 튜너 실제 화면: 밸런스가 차오르며 다섯 갈래가 코어에 붙고 PERFECT가 되는 장면">
+    <div class="art" aria-label="VBTI 보컬튜너 실제 화면: 소리 길(들숨·날숨·접촉·공명·산출)이 목소리에 맞춰 움직이는 장면과 밸런스 오각형이 번갈아 나옵니다">
       <video autoplay muted loop playsinline poster="img/core_poster.jpg"><source src="img/core_loop.mp4" type="video/mp4"></video>
+      <video class="alt" autoplay muted loop playsinline poster="img/path_poster.jpg"><source src="img/path_loop.mp4" type="video/mp4"></video>
+      <script>(function(){try{var a=document.currentScript.parentNode;a.classList.add("swap");setInterval(function(){a.classList.toggle("swap")},8000)}catch(e){}})();</script>
     </div>
   </div>
 </section>
@@ -250,9 +254,9 @@
       <p>오픈믹 회원이 컷 없이 한 번에 부른 커버. 음정 보정 없이 믹스만 얹었습니다. 레슨의 결과물이 이렇게 나옵니다.</p>
     </div>
     <div class="shows">
-      <a class="show" href="https://youtube.com/shorts/VekeQTe9Y4o"><video autoplay muted loop playsinline poster="img/byeol_poster.jpg"><source src="img/byeol_loop.mp4" type="video/mp4"></video><div class="veil"></div><div class="chip">#1 · ONE TAKE</div><div class="dur">1:00</div><div class="play">▶</div><div class="txt"><div class="tag">안치환</div><h3>우리가 어느 별에서</h3><p><b>▶ 유튜브 쇼츠</b> · 전곡 4:19는 @vbti_kr</p></div></a>
-      <a class="show" href="https://youtube.com/shorts/U-WEgMoOz7w"><video autoplay muted loop playsinline poster="img/kaiju_poster.jpg"><source src="img/kaiju_loop.mp4" type="video/mp4"></video><div class="veil"></div><div class="chip">#2 · ONE TAKE</div><div class="dur">0:52</div><div class="play">▶</div><div class="txt"><div class="tag">Vaundy</div><h3>怪獣の花唄 괴수의 꽃노래</h3><p><b>▶ 유튜브 쇼츠</b> · 2:51 원테이크 전곡도</p></div></a>
-      <a class="show" href="https://www.youtube.com/@vbti_kr"><video autoplay muted loop playsinline poster="img/jureum_poster.jpg"><source src="img/jureum_loop.mp4" type="video/mp4"></video><div class="veil"></div><div class="chip">#3 · NEXT</div><div class="dur">3:48</div><div class="play">▶</div><div class="txt"><div class="tag">Vaundy</div><h3>しわあわせ 주름맞추기</h3><p><b>▶ 10/7 19:00 공개</b> · 유튜브 @vbti_kr</p></div></a>
+      <a class="show" href="https://youtube.com/shorts/kNxrwY-hjhY"><video autoplay muted loop playsinline poster="img/apriori_poster.jpg"><source src="img/apriori_loop.mp4" type="video/mp4"></video><div class="veil"></div><div class="chip">#1 · ONE TAKE</div><div class="dur">1:01</div><div class="play">▶</div><div class="txt"><div class="tag">Mrs. GREEN APPLE</div><h3>ア・プリオリ</h3><p><b>▶ 유튜브 쇼츠</b> · 12/15 공개 · 보컬튜너 켜고 한 번에</p></div></a>
+      <a class="show" href="https://youtube.com/shorts/MVsnDscwzuQ"><video autoplay muted loop playsinline poster="img/gidarin_poster.jpg"><source src="img/gidarin_loop.mp4" type="video/mp4"></video><div class="veil"></div><div class="chip">#2 · ONE TAKE</div><div class="dur">1:37</div><div class="play">▶</div><div class="txt"><div class="tag">검정치마</div><h3>기다린 만큼, 더</h3><p><b>▶ 유튜브 쇼츠</b> · 12/14 공개 · 보컬튜너 켜고 한 번에</p></div></a>
+      <a class="show" href="https://youtube.com/shorts/hGo4hpobSEM"><video autoplay muted loop playsinline poster="img/sipeoreon_poster.jpg"><source src="img/sipeoreon_loop.mp4" type="video/mp4"></video><div class="veil"></div><div class="chip">#3 · ONE TAKE</div><div class="dur">0:59</div><div class="play">▶</div><div class="txt"><div class="tag">쏜애플</div><h3>시퍼런 봄</h3><p><b>▶ 유튜브 쇼츠</b> · 풀버전 4:10은 @vbti_kr</p></div></a>
     </div>
   </div>
 </section>
