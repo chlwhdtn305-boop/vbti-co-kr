@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VBTI 보컬 튜너 · 앱 받기</title>
+<meta name="description" content="내 목소리가 보이는 보컬 튜너 VBTI. 앱에서 7일 무료로 써 보세요.">
+<meta property="og:title" content="VBTI 보컬 튜너 · 앱 받기">
+<meta property="og:image" content="https://vbti.co.kr/og-image.png">
+<style>
+html,body{margin:0;height:100%;background:#0b0b0d;color:#f3efe6;font-family:'Noto Serif KR','Noto Serif CJK KR',serif}
+.w{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 24px;box-sizing:border-box;text-align:center}
+h1{font-size:26px;font-weight:700;margin:0 0 10px;letter-spacing:.02em}
+p{font-size:15px;line-height:1.7;color:#c9c2b2;margin:0 0 28px}
+.l{width:56px;height:1px;background:#c8a96a;margin:0 auto 22px}
+a.b{display:block;width:100%;max-width:320px;box-sizing:border-box;padding:16px 18px;margin:0 0 12px;border-radius:12px;font-size:16px;font-weight:700;text-decoration:none}
+a.p{background:#c8a96a;color:#0b0b0d}
+a.s{border:1px solid #57503f;color:#f3efe6}
+small{display:block;margin-top:18px;font-size:12px;color:#8a8475}
+</style>
+</head>
+<body>
+<div class="w">
+<h1 id="t">VBTI 보컬 튜너</h1>
+<div class="l"></div>
+<p id="d">내 목소리가 보이는 보컬 튜너.<br>앱에서 7일 무료로 써 보세요.</p>
+<a class="b p" id="a1" href="https://apps.apple.com/app/id6836698781">아이폰 · App Store에서 받기</a>
+<a class="b s" id="a2" href="https://play.google.com/store/apps/details?id=kr.vbti.tuner">안드로이드 · Google Play에서 받기</a>
+<small id="m">잠시 뒤 스토어로 넘어갑니다.</small>
+</div>
+<script>
+(function(){
+var ua=navigator.userAgent||'';
+var q=new URLSearchParams(location.search);
+var src=(q.get('s')||'ad').replace(/[^a-z0-9_]/gi,'').slice(0,20);
+var en=q.get('lang')==='en'||!/^ko/i.test(navigator.language||'ko');
+var ios='https://apps.apple.com/app/id6836698781';
+var pkg='kr.vbti.tuner';
+var ref=encodeURIComponent('utm_source='+src+'&utm_medium=ad');
+var play='https://play.google.com/store/apps/details?id='+pkg+'&referrer='+ref;
+var a1=document.getElementById('a1'),a2=document.getElementById('a2');
+a2.href=play;
+if(en){
+document.documentElement.lang='en';
+document.title='VBTI Vocal Tuner · Get the app';
+document.getElementById('d').innerHTML='See your voice as you sing.<br>Try it free for 7 days in the app.';
+document.getElementById('t').textContent='VBTI Vocal Tuner';
+a1.textContent='iPhone · Get it on the App Store';
+a2.textContent='Android · Get it on Google Play';
+document.getElementById('m').textContent='Taking you to the store…';
+}
+var isIOS=/iPhone|iPad|iPod/i.test(ua);
+var isAnd=/Android/i.test(ua);
+if(isIOS){a2.style.display='none';setTimeout(function(){location.href=ios;},300);}
+else if(isAnd){a1.style.display='none';a2.className='b p';
+setTimeout(function(){location.href='market://details?id='+pkg+'&referrer='+ref;},300);
+setTimeout(function(){if(!document.hidden)location.href=play;},1800);}
+else{document.getElementById('m').style.display='none';}
+})();
+</script>
+</body>
+</html>
