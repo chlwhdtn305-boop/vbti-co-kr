@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VBTI × 오픈믹 — 목소리 유형 진단부터 커버 영상까지</title>
-<meta name="description" content="VBTI 밸런스 튜너(무료)로 목소리 기준을 잡고, 안양 오픈믹에서 보컬 레슨·커버 영상 촬영·믹싱·AI 작곡·스튜디오 예약까지.">
+<title>오픈믹 보컬 스튜디오 · 안양 1:1 보컬 레슨 — VBTI</title>
+<meta name="description" content="안양 오픈믹 보컬 스튜디오. 1:1 보컬 레슨, 입시·오디션 점검, 말하는 목소리 상담. 첫 상담 50분 무료, 8주 뒤 커버 영상 1편.">
 <link rel="canonical" href="https://vbti.co.kr/">
 <meta property="og:title" content="VBTI × 오픈믹 — 목소리 유형 진단부터 커버 영상까지">
 <meta property="og:description" content="무료 밸런스 튜너로 시작해서 보컬 레슨·커버 영상·믹싱까지, 안양 오픈믹.">
@@ -195,54 +195,140 @@
   footer { padding-block: 28px 44px; font-family: var(--mono); font-size: 11.5px; color: var(--muted); line-height: 1.8; }
   footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
   @media (prefers-reduced-motion: reduce) { .btn, .show { transition: none; } }
+
+  /* 12/27 academy layout */
+  .hero h1 { font-size: clamp(40px, 6.4vw, 76px); }
+  .ask3 { display: grid; gap: 10px; max-width: 460px; }
+  .ask3 a { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 20px; border-radius: 14px; text-decoration: none; font-weight: 700; font-size: 16px; border: 1px solid var(--gold); color: var(--gold-hi); background: var(--surface); }
+  .ask3 a:first-child { background: linear-gradient(180deg, var(--gold-hi), var(--gold)); color: #1a1406; border-color: transparent; }
+  .ask3 a i { font-style: normal; font-family: var(--mono); font-size: 12px; opacity: .8; }
+  .ask3 + .note { margin-top: 12px; font-size: 13px; color: var(--muted); }
+  .cats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  @media (max-width: 880px) { .cats { grid-template-columns: 1fr; } }
+  .cat { display: flex; flex-direction: column; gap: 10px; padding: 24px 22px; border: 1px solid var(--line-strong); border-radius: 18px; background: var(--surface); }
+  .cat .k { font-family: var(--mono); font-size: 11px; letter-spacing: .18em; color: var(--gold); }
+  .cat h3 { font-family: var(--display); font-weight: 900; font-size: 24px; line-height: 1.25; margin: 0; }
+  .cat p { margin: 0; color: var(--fg-2); font-size: 14.5px; flex: 1; }
+  .cat .btn { align-self: flex-start; margin-top: 6px; }
+  .crs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  @media (max-width: 880px) { .crs { grid-template-columns: 1fr; } }
+  .crs > div { padding: 22px; border: 1px solid var(--line); border-top: 2px solid var(--gold); border-radius: 0 0 16px 16px; background: var(--surface); }
+  .crs h3 { font-family: var(--display); font-weight: 700; font-size: 20px; margin: 0 0 6px; }
+  .crs p { margin: 0 0 12px; color: var(--fg-2); font-size: 14.5px; }
+  .crs b.pr { font-family: var(--mono); font-weight: 500; color: var(--gold-hi); font-size: 15px; }
+  .crs .more { margin-top: 18px; font-size: 14px; color: var(--fg-2); }
+  .crs .more a { color: var(--gold-hi); }
+  .wk { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+  @media (max-width: 880px) { .wk { grid-template-columns: 1fr; gap: 20px; } }
+  .wk h3 { font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .16em; color: var(--gold); margin: 0 0 10px; }
+  .wk ol { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-strong); }
+  .wk li { display: grid; grid-template-columns: 62px 1fr; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 14.5px; color: var(--fg-2); }
+  .wk li i { font-style: normal; font-family: var(--mono); font-size: 12px; color: var(--muted); padding-top: 3px; }
+  .wk li b { display: block; font-family: var(--display); font-size: 17px; color: var(--fg); margin-bottom: 2px; }
+  .tools { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  @media (max-width: 880px) { .tools { grid-template-columns: 1fr; } }
+  .tool { display: block; text-decoration: none; padding: 20px 22px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+  .tool:hover { border-color: var(--gold); }
+  .tool small { font-family: var(--mono); font-size: 11px; letter-spacing: .16em; color: #9fd6ab; }
+  .tool h3 { font-family: var(--display); font-size: 20px; margin: 6px 0 4px; }
+  .tool p { margin: 0; color: var(--fg-2); font-size: 14px; }
+  .bar { display: none; }
+  @media (max-width: 760px) { .bar { display: flex; position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); z-index: 20; align-items: center; justify-content: center; height: 52px; border-radius: 999px; background: linear-gradient(180deg, var(--gold-hi), var(--gold)); color: #1a1406; font-weight: 700; font-size: 15px; text-decoration: none; box-shadow: 0 10px 30px rgba(0,0,0,.6); } body { padding-bottom: 84px; } }
 </style>
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top"><b>OPEN MIC</b><span>× VBTI</span></a>
-    <nav><a href="#services">하는 일</a><a href="#onetake">원테이크</a><a href="#how">진단 → 레슨</a><a href="#studio">스튜디오</a><a href="#book">책</a><a href="#coach">코치</a><a href="#visit">오시는 길</a></nav>
-    <a class="btn gold sm" href="https://vbti.kr/tuner?s=cokr">무료 튜너 열기</a>
+    <a class="brand" href="#top"><b>OPEN MIC</b><span>보컬 스튜디오</span></a>
+    <nav><a href="#consult">상담</a><a href="#course">과정</a><a href="#week">8주 커리큘럼</a><a href="#onetake">결과물</a><a href="#coach">코치</a><a href="#tools">튜너 · 앱 · 책</a><a href="#visit">오시는 길</a></nav>
+    <a class="btn gold sm" href="#consult">상담하기</a>
   </div>
 </header>
 
 <section class="hero" id="top">
   <div class="wrap">
     <div>
-      <div class="eyebrow">안양 · 보컬 스튜디오 · AI 보이스 진단</div>
+      <div class="eyebrow">안양 · 1:1 보컬 레슨 · 첫 상담 50분 무료</div>
       <h1>노래 원해?<br><em>그럼 여기.</em></h1>
-      <p class="lead">폰 하나로 목이 대신 내는 순간을 잡아주는 <b>VBTI 밸런스 튜너</b>, 무료. 거기서 시작해 보컬 레슨 → 커버 영상 → 믹싱까지, 안양 오픈믹 하나로 이어집니다.</p>
-      <div class="cta">
-        <a class="btn gold" href="https://vbti.kr/?s=cokr">내 목소리 유형 보기 · 무료</a>
-        <a class="btn" href="https://vbti.kr/tuner?s=cokr">밸런스 튜너 · 무료</a>
-        <a class="btn" href="#visit">첫 상담 50분 무료</a>
+      <p class="lead">코치가 직접 듣고 어디부터 할지 정합니다. 8주를 채우면 원테이크 커버 영상 1편과 숏폼이 남습니다.</p>
+      <div class="ask3">
+        <a href="https://open.kakao.com/o/s1kpIOLi">실력향상 · 전문 상담<i>카톡 →</i></a>
+        <a href="https://open.kakao.com/o/s1kpIOLi">입시 · 오디션 · 실기 상담<i>카톡 →</i></a>
+        <a href="https://open.kakao.com/o/s1kpIOLi">말하는 목소리 · 스피치 상담<i>카톡 →</i></a>
       </div>
-      <div class="meta"><span>16 유형 · 5축 코어</span><span>매일 10:00–22:00</span><span>0507-1413-5530</span></div>
+      <p class="note">카톡 오픈채팅으로 바로 연결돼요 · 전화 0507-1413-5530 · 매일 10:00–22:00</p>
     </div>
-    <div class="art" aria-label="VBTI 보컬튜너 실제 화면: 소리 길(들숨·날숨·접촉·공명·산출)이 목소리에 맞춰 움직이는 장면과 밸런스 오각형이 번갈아 나옵니다">
-      <video autoplay muted loop playsinline poster="img/core_poster.jpg"><source src="img/core_loop.mp4" type="video/mp4"></video>
-      <video class="alt" autoplay muted loop playsinline poster="img/path_poster.jpg"><source src="img/path_loop.mp4" type="video/mp4"></video>
-      <script>(function(){try{var a=document.currentScript.parentNode;a.classList.add("swap");setInterval(function(){a.classList.toggle("swap")},8000)}catch(e){}})();</script>
+    <div class="phone" aria-label="오픈믹 회원이 컷 없이 한 번에 부른 커버 영상">
+      <video autoplay muted loop playsinline poster="img/apriori_poster.jpg"><source src="img/apriori_loop.mp4" type="video/mp4"></video>
+      <div class="chip">ONE TAKE</div>
+      <div class="foot"><b>이 소리, 튜닝 안 했습니다</b><span>레슨 8주의 결과물 · 음정 보정 없이 믹스만</span></div>
     </div>
   </div>
 </section>
 
-<div class="ticker" aria-hidden="true"><div><span>VBTI 유형 분석</span>·<span>밸런스 튜너</span>·<span>보컬 레슨</span>·<span>입시 점검</span>·<span>커버 영상 촬영</span>·<span>믹싱 · 마스터링</span>·<span>AI 작곡</span>·<span>스튜디오 예약</span>·<span>VBTI 유형 분석</span>·<span>밸런스 튜너</span>·<span>보컬 레슨</span>·<span>입시 점검</span>·<span>커버 영상 촬영</span>·<span>믹싱 · 마스터링</span>·<span>AI 작곡</span>·<span>스튜디오 예약</span>·</div></div>
-
-<section id="services">
+<section id="consult">
   <div class="wrap">
     <div class="sec-h">
-      <div><div class="eyebrow">Services</div><h2>오픈믹이 하는 일</h2></div>
-      <p>무료 진단으로 시작해서 필요한 만큼만 고르면 됩니다. 가격은 전부 정가 표기, 숨은 비용 없음.</p>
+      <div><div class="eyebrow">Consult</div><h2>무엇 때문에 오셨나요</h2></div>
+      <p>셋 중 하나만 고르면 됩니다. 첫 상담 50분은 무료입니다.</p>
     </div>
-    <div class="ledger">
-      <div class="row free"><div class="no">01</div><div class="name">VBTI 유형 분석<small>FREE · 3분</small></div><div class="what">16문항으로 내 목소리 유형을 뽑고, 실제 녹음으로 "내가 아는 내 목소리 vs AI가 들은 목소리"를 비교합니다.</div><div class="price"><b>무료</b><span>정밀 리포트 2,900원</span></div><div class="go"><a class="btn sm gold" href="https://vbti.kr/?s=cokr">테스트 시작</a></div></div>
-      <div class="row free"><div class="no">02</div><div class="name">VBTI 밸런스 튜너<small>FREE · 브라우저</small></div><div class="what">음정만 보는 튜너가 아니라 목이 대신 내고 있는지까지 봅니다. 기준 잡기 → 홀드 → 완곡 분석. 폰 하나로 매일 연습.</div><div class="price"><b>무료</b><span>30일 연습권 2,900원</span></div><div class="go"><a class="btn sm gold" href="https://vbti.kr/tuner?s=cokr">튜너 열기</a></div></div>
-      <div class="row"><div class="no">03</div><div class="name">보컬 레슨<small>1:1 · 안양 스튜디오</small></div><div class="what">VBTI 결과를 기준으로 시작하는 1:1 레슨. 취미·축가·입시 전부, 첫 상담 50분은 무료입니다.</div><div class="price"><b>50,000원</b><span>원데이 60분 · 정기 월 4회 250,000원</span></div><div class="go"><a class="btn sm" href="#visit">상담 예약</a></div></div>
-      <div class="row"><div class="no">04</div><div class="name">입시 점검<small>실용음악 · 서브 코치</small></div><div class="what">다니는 학원은 그대로. 실기 곡을 가져오면 늘고 있는지 숫자로 보여주고 다음 4주를 잡아드립니다.</div><div class="price"><b>100,000원</b><span>회당 · 첫 5명 70,000원 · 정기 월 4회 350,000원</span></div><div class="go"><a class="btn sm" href="https://vbti.kr/audition?s=cokr">자세히</a></div></div>
-      <div class="row"><div class="no">05</div><div class="name">커버 영상 촬영<small>원테이크 · 믹스 포함</small></div><div class="what">정기 레슨 8주를 채우면 스튜디오에서 커버 영상 1편과 숏폼까지 찍어드립니다. 튜닝 없이 한 번에, 원음 그대로.</div><div class="price"><b>포함</b><span>정기 8주 등록 시</span></div><div class="go"><a class="btn sm" href="#onetake">결과물 보기</a></div></div>
-      <div class="row"><div class="no">06</div><div class="name">믹싱 · 마스터링<small>보컬 전문</small></div><div class="what">Waves · iZotope 체인으로 라이브 원음을 살리는 믹스. 커버·자작곡·음원 발매용. 곡 단위로 견적 드립니다.</div><div class="price"><b>곡당 견적</b><span>오픈채팅으로 파일 보내주세요</span></div><div class="go"><a class="btn sm" href="https://open.kakao.com/o/s1kpIOLi">문의</a></div></div>
-      <div class="row"><div class="no">07</div><div class="name">AI 작곡 · 커스텀 트랙<small>Suno 기반</small></div><div class="what">짧은 디렉션만 주시면 광고·배경·커버용 트랙을 뽑아드립니다. 가사 → 곡 → 리얼 리메이크까지 한 흐름으로.</div><div class="price"><b>곡당 견적</b><span>용도·길이 알려주세요</span></div><div class="go"><a class="btn sm" href="https://open.kakao.com/o/s1kpIOLi">문의</a></div></div>
-      <div class="row"><div class="no">08</div><div class="name">스튜디오 예약 이용<small>공간 대여 · 일·월·화</small></div><div class="what">마이크·모니터·녹음 세팅 그대로 쓰는 1인 연습·녹음실. 웰컴 음료 무료, 고양이 키키가 상주합니다.</div><div class="price"><b>13,000원</b><span>시간당</span></div><div class="go"><a class="btn sm" href="https://open.kakao.com/o/s1kpIOLi">예약 문의</a></div></div>
+    <div class="cats">
+      <div class="cat"><div class="k">01</div><h3>실력향상 · 전문</h3><p>VBTI 결과를 기준으로 시작하는 1:1 레슨. 코치가 직접 듣고 어디부터 할지 정합니다.</p><a class="btn gold" href="https://open.kakao.com/o/s1kpIOLi">상담하기</a></div>
+      <div class="cat"><div class="k">02</div><h3>입시 · 오디션 · 실기</h3><p>다니는 학원은 그대로. 실기 곡을 가져오면 늘고 있는지 숫자로 보여주고 다음 4주를 잡아드립니다.</p><a class="btn gold" href="https://open.kakao.com/o/s1kpIOLi">상담하기</a></div>
+      <div class="cat"><div class="k">03</div><h3>말하는 목소리 · 스피치</h3><p>면접 · 발표 · 전화 전에. 폰으로 말하는 목소리 진단을 먼저 해 보고 그 결과를 들고 오시면 됩니다.</p><a class="btn gold" href="https://open.kakao.com/o/s1kpIOLi">상담하기</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-h">
+      <div><div class="eyebrow">How to start</div><h2>등록은 이 순서로</h2></div>
+    </div>
+    <div class="how">
+      <div class="steps">
+        <div class="step"><div class="k">STEP 1</div><div><h3>유형 뽑기</h3><p>vbti.kr에서 16문항. 내 목소리가 16가지 중 어디인지, 3분.</p></div></div>
+        <div class="step"><div class="k">STEP 2</div><div><h3>튜너로 기준 잡기</h3><p>진성으로 웃다가 "아~". 오늘 내 목소리 기준을 폰이 잡아줍니다. 매일 무료.</p></div></div>
+        <div class="step"><div class="k">STEP 3</div><div><h3>첫 상담 50분</h3><p>결과를 들고 스튜디오로. 코치가 직접 듣고 어디부터 할지 정합니다. 무료.</p></div></div>
+        <div class="step"><div class="k">STEP 4</div><div><h3>레슨 → 커버 영상</h3><p>8주를 채우면 원테이크 커버 영상과 숏폼이 남습니다. 믹싱까지 포함.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="course">
+  <div class="wrap">
+    <div class="sec-h">
+      <div><div class="eyebrow">Course</div><h2>안양 스튜디오 과정</h2></div>
+      <p>가격은 전부 정가 표기, 숨은 비용 없음.</p>
+    </div>
+    <div class="crs">
+      <div><h3>커버 영상 완성 · 8주 과정</h3><p>주 1회 1:1 레슨. 8주를 채우면 커버 영상 1편과 숏폼까지 찍어드립니다.</p><b class="pr">월 4회 250,000원</b></div>
+      <div><h3>밸런스 찾기 · 원데이 60분</h3><p>노래 한 곡을 듣고 어디서 밸런스가 무너지는지 같이 찾습니다.</p><b class="pr">50,000원</b></div>
+      <div><h3>축가 한 곡 · 4회 과정</h3><p>정한 한 곡을 4회 안에 다듬습니다. 날짜가 잡혀 있으면 상담 때 알려 주세요.</p><b class="pr">상담 때 안내</b></div>
+    </div>
+    <p class="crs more" style="display:block">안양까지 오기 어려우면 → <a href="https://vbti.kr/lesson?s=cokr">온라인 원데이 레슨 · 줌 60분 50,000원</a> &nbsp;·&nbsp; 입시생은 → <a href="https://vbti.kr/audition?s=cokr">입시 점검 자세히</a></p>
+  </div>
+</section>
+
+<section id="week">
+  <div class="wrap">
+    <div class="sec-h">
+      <div><div class="eyebrow">8-Week Curriculum</div><h2>8주 커리큘럼</h2></div>
+      <p>앞 4주는 기초를 잡고, 뒤 4주는 한 곡을 완성합니다.</p>
+    </div>
+    <div class="wk">
+      <div><h3>1~4주 · 보컬 기초 세팅</h3><ol>
+        <li><i>WK 01</i><span><b>진단 &amp; 기준 잡기</b>vbti.kr로 보이스 타입 확인 → 첫 상담 진단표 → 튜너 기준 잡기</span></li>
+        <li><i>WK 02</i><span><b>구간 넘기기 &amp; 곡 적용</b>파사지오 구간 연습 → 곡 1절 무반주로 밸런스 라인 확인</span></li>
+        <li><i>WK 03</i><span><b>호흡 &amp; 자세 안정화</b>30분 스케일 + 30분 곡 적용 · 호흡 컨트롤과 자세·발성 습관 교정</span></li>
+        <li><i>WK 04</i><span><b>기초 종합 점검</b>4주간의 스케일·호흡·발음 습관을 튜너 기록과 함께 종합 점검</span></li>
+      </ol></div>
+      <div><h3>5~8주 · 곡 완성 &amp; 스타일 확장</h3><ol>
+        <li><i>WK 05</i><span><b>스타일 탐색</b>다양한 스타일 4~6곡을 함께 들어보며 빌드업할 한 곡을 선정</span></li>
+        <li><i>WK 06</i><span><b>빌드업 I</b>선정한 곡을 파트별로 다듬으며 완성도를 끌어올림</span></li>
+        <li><i>WK 07</i><span><b>빌드업 II</b>다이내믹과 표현력을 보강</span></li>
+        <li><i>WK 08</i><span><b>완성 &amp; 확장</b>완성도를 최종 점검하고 커버 영상 1편 + 숏폼을 제작</span></li>
+      </ol></div>
     </div>
   </div>
 </section>
@@ -261,17 +347,20 @@
   </div>
 </section>
 
-<section id="how">
+<section id="coach">
   <div class="wrap">
-    <div class="sec-h">
-      <div><div class="eyebrow">How it connects</div><h2>진단에서 커버 영상까지, 한 줄로</h2></div>
-    </div>
-    <div class="how">
-      <div class="steps">
-        <div class="step"><div class="k">STEP 1</div><div><h3>유형 뽑기</h3><p>vbti.kr에서 16문항. 내 목소리가 16가지 중 어디인지, 3분.</p></div></div>
-        <div class="step"><div class="k">STEP 2</div><div><h3>튜너로 기준 잡기</h3><p>진성으로 웃다가 "아~". 오늘 내 목소리 기준을 폰이 잡아줍니다. 매일 무료.</p></div></div>
-        <div class="step"><div class="k">STEP 3</div><div><h3>첫 상담 50분</h3><p>결과를 들고 스튜디오로. 코치가 직접 듣고 어디부터 할지 정합니다. 무료.</p></div></div>
-        <div class="step"><div class="k">STEP 4</div><div><h3>레슨 → 커버 영상</h3><p>8주를 채우면 원테이크 커버 영상과 숏폼이 남습니다. 믹싱까지 포함.</p></div></div>
+    <div class="sec-h"><div><div class="eyebrow">Coach</div><h2>최종수 · 오픈믹 대표</h2></div></div>
+    <div class="coach">
+      <div class="portrait"><img src="img/coach.jpg" alt="오픈믹 대표 최종수 프로필 사진"><div class="name">최종수<span>VOCAL COACH · 18 YEARS</span></div></div>
+      <div>
+        <ul>
+          <li><b>보컬 지도</b><span>보컬 코치 18년 · 안양 오픈믹 뮤직스튜디오 운영</span></li>
+          <li><b>동아방송예술대</b><span>실용음악 보컬 전공</span></li>
+          <li><b>경찰교향악단</b><span>보컬병 복무</span></li>
+          <li><b>출강</b><span>잼 · 파워보컬 · 케이노트 · 모던K</span></li>
+          <li><b>VBTI</b><span>AI 보이스 진단 · 밸런스 튜너 설계·개발</span></li>
+        </ul>
+        <div class="quote"><p>잘 부르는 사람은 혼자만의 싸움을 이겨낸 사람입니다. 그 싸움에 모니터 하나 붙여 드립니다.</p><cite>최종수 · VBTI 밸런스 튜너 첫 화면</cite></div>
       </div>
     </div>
   </div>
@@ -289,6 +378,25 @@
       <figure><img src="img/gear.jpg" alt="스튜디오 악기와 모니터 스피커, 기타와 키보드" loading="lazy"><figcaption><b>GEAR</b>마이크 · 모니터 · 기타 · 키보드</figcaption></figure>
       <figure><img src="img/neon.jpg" alt="스튜디오 네온 사인과 녹음 부스" loading="lazy"><figcaption><b>NIGHT</b>22시까지 · 예약하면 혼자 써도 됨</figcaption></figure>
       <figure><img src="img/kiki.jpg" alt="매장 고양이 키키가 유리창 너머를 보는 모습" loading="lazy"><figcaption><b>KIKI</b>상주 고양이 · 상담 온 분과 놀아줌</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="tools">
+  <div class="wrap">
+    <div class="sec-h">
+      <div><div class="eyebrow">Free tools</div><h2>오기 전에 폰으로 먼저</h2></div>
+      <p>오픈믹이 직접 만든 진단 도구입니다. 결과를 들고 오시면 상담이 빨라집니다.</p>
+    </div>
+    <div class="art" style="margin-bottom:24px" aria-label="VBTI 보컬튜너 실제 화면: 소리 길(들숨·날숨·접촉·공명·산출)이 목소리에 맞춰 움직이는 장면과 밸런스 오각형이 번갈아 나옵니다">
+      <video autoplay muted loop playsinline poster="img/core_poster.jpg"><source src="img/core_loop.mp4" type="video/mp4"></video>
+      <video class="alt" autoplay muted loop playsinline poster="img/path_poster.jpg"><source src="img/path_loop.mp4" type="video/mp4"></video>
+      <script>(function(){try{var a=document.currentScript.parentNode;a.classList.add("swap");setInterval(function(){a.classList.toggle("swap")},8000)}catch(e){}})();</script>
+    </div>
+    <div class="tools">
+      <a class="tool" href="https://vbti.kr/?s=cokr"><small>FREE · 3분</small><h3>내 목소리 유형 보기</h3><p>16문항으로 내 목소리가 16가지 중 어디인지.</p></a>
+      <a class="tool" href="https://vbti.co.kr/app?s=cokr"><small>APP · App Store · Google Play</small><h3>보컬튜너 VBTI 앱</h3><p>음정만이 아니라 목이 대신 내고 있는지까지. 소리 길 · AI 코치.</p></a>
+      <a class="tool" href="https://vbti.kr/tuner?speak=1&amp;s=cokr"><small>FREE · 한 문장</small><h3>말하는 목소리 진단</h3><p>한 문장만 말하면 첫소리 · 말끝 · 숨 쉰 자리를 보여 줍니다.</p></a>
     </div>
   </div>
 </section>
@@ -321,21 +429,21 @@
   </div>
 </section>
 
-<section id="coach">
+<section id="services">
   <div class="wrap">
-    <div class="sec-h"><div><div class="eyebrow">Coach</div><h2>최종수 · 오픈믹 대표</h2></div></div>
-    <div class="coach">
-      <div class="portrait"><img src="img/coach.jpg" alt="오픈믹 대표 최종수 프로필 사진"><div class="name">최종수<span>VOCAL COACH · 18 YEARS</span></div></div>
-      <div>
-        <ul>
-          <li><b>보컬 지도</b><span>보컬 코치 18년 · 안양 오픈믹 뮤직스튜디오 운영</span></li>
-          <li><b>동아방송예술대</b><span>실용음악 보컬 전공</span></li>
-          <li><b>경찰교향악단</b><span>보컬병 복무</span></li>
-          <li><b>출강</b><span>잼 · 파워보컬 · 케이노트 · 모던K</span></li>
-          <li><b>VBTI</b><span>AI 보이스 진단 · 밸런스 튜너 설계·개발</span></li>
-        </ul>
-        <div class="quote"><p>잘 부르는 사람은 혼자만의 싸움을 이겨낸 사람입니다. 그 싸움에 모니터 하나 붙여 드립니다.</p><cite>최종수 · VBTI 밸런스 튜너 첫 화면</cite></div>
-      </div>
+    <div class="sec-h">
+      <div><div class="eyebrow">Price list</div><h2>전체 서비스 · 가격</h2></div>
+      <p>필요한 만큼만 고르면 됩니다. 가격은 전부 정가 표기, 숨은 비용 없음.</p>
+    </div>
+    <div class="ledger">
+      <div class="row free"><div class="no">01</div><div class="name">VBTI 유형 분석<small>FREE · 3분</small></div><div class="what">16문항으로 내 목소리 유형을 뽑고, 실제 녹음으로 "내가 아는 내 목소리 vs AI가 들은 목소리"를 비교합니다.</div><div class="price"><b>무료</b><span>정밀 리포트 2,900원</span></div><div class="go"><a class="btn sm gold" href="https://vbti.kr/?s=cokr">테스트 시작</a></div></div>
+      <div class="row free"><div class="no">02</div><div class="name">VBTI 밸런스 튜너<small>FREE · 브라우저</small></div><div class="what">음정만 보는 튜너가 아니라 목이 대신 내고 있는지까지 봅니다. 기준 잡기 → 홀드 → 완곡 분석. 폰 하나로 매일 연습.</div><div class="price"><b>무료</b><span>30일 연습권 2,900원</span></div><div class="go"><a class="btn sm gold" href="https://vbti.kr/tuner?s=cokr">튜너 열기</a></div></div>
+      <div class="row"><div class="no">03</div><div class="name">보컬 레슨<small>1:1 · 안양 스튜디오</small></div><div class="what">VBTI 결과를 기준으로 시작하는 1:1 레슨. 첫 상담 50분은 무료입니다.</div><div class="price"><b>50,000원</b><span>원데이 60분 · 정기 월 4회 250,000원</span></div><div class="go"><a class="btn sm" href="#consult">상담 예약</a></div></div>
+      <div class="row"><div class="no">04</div><div class="name">입시 점검<small>실용음악 · 서브 코치</small></div><div class="what">다니는 학원은 그대로. 실기 곡을 가져오면 늘고 있는지 숫자로 보여주고 다음 4주를 잡아드립니다.</div><div class="price"><b>100,000원</b><span>회당 · 첫 5명 70,000원 · 정기 월 4회 350,000원</span></div><div class="go"><a class="btn sm" href="https://vbti.kr/audition?s=cokr">자세히</a></div></div>
+      <div class="row"><div class="no">05</div><div class="name">커버 영상 촬영<small>원테이크 · 믹스 포함</small></div><div class="what">정기 레슨 8주를 채우면 스튜디오에서 커버 영상 1편과 숏폼까지 찍어드립니다. 튜닝 없이 한 번에, 원음 그대로.</div><div class="price"><b>포함</b><span>정기 8주 등록 시</span></div><div class="go"><a class="btn sm" href="#onetake">결과물 보기</a></div></div>
+      <div class="row"><div class="no">06</div><div class="name">믹싱 · 마스터링<small>보컬 전문</small></div><div class="what">Waves · iZotope 체인으로 라이브 원음을 살리는 믹스. 커버·자작곡·음원 발매용. 곡 단위로 견적 드립니다.</div><div class="price"><b>곡당 견적</b><span>오픈채팅으로 파일 보내주세요</span></div><div class="go"><a class="btn sm" href="https://open.kakao.com/o/s1kpIOLi">문의</a></div></div>
+      <div class="row"><div class="no">07</div><div class="name">AI 작곡 · 커스텀 트랙<small>Suno 기반</small></div><div class="what">짧은 디렉션만 주시면 광고·배경·커버용 트랙을 뽑아드립니다. 가사 → 곡 → 리얼 리메이크까지 한 흐름으로.</div><div class="price"><b>곡당 견적</b><span>용도·길이 알려주세요</span></div><div class="go"><a class="btn sm" href="https://open.kakao.com/o/s1kpIOLi">문의</a></div></div>
+      <div class="row"><div class="no">08</div><div class="name">스튜디오 예약 이용<small>공간 대여 · 일·월·화</small></div><div class="what">마이크·모니터·녹음 세팅 그대로 쓰는 1인 연습·녹음실. 웰컴 음료 무료, 고양이 키키가 상주합니다.</div><div class="price"><b>13,000원</b><span>시간당</span></div><div class="go"><a class="btn sm" href="https://open.kakao.com/o/s1kpIOLi">예약 문의</a></div></div>
     </div>
   </div>
 </section>
@@ -366,6 +474,8 @@
     </div>
   </div>
 </section>
+
+<a class="bar" href="https://open.kakao.com/o/s1kpIOLi">첫 상담 50분 무료 · 카톡 상담</a>
 
 <footer>
   <div class="wrap">
